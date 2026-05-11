@@ -5,3 +5,7 @@ curl -LO https://github.com/javimosch/color-format/releases/latest/download/colo
 chmod +x color-format-linux-amd64; sudo mv color-format-linux-amd64 /usr/local/bin/color-format
 ```
 Usage: `color-format hex '#ff0000'` → `RGB: rgb(255, 0, 0)`
+
+---
+
+This tool is a plugin for [supercli](https://github.com/javimosch/supercli) — an AI-friendly, config-driven dynamic CLI platform.
